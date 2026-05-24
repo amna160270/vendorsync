@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VendorSync
 
 VendorSync is a multi-vendor marketplace built with **Flutter** and **Supabase**. Customers browse shops, add items to a cart, and check out. Vendors manage products, orders, and in-store POS sales. Admins approve vendors, adjust commissions, and review platform metrics.
@@ -105,3 +106,7 @@ Register accounts with role **customer**, **vendor**, or **admin** on the sign-u
 ## License
 
 Private project — not published to pub.dev (`publish_to: 'none'`).
+=======
+# vendorsync
+VendorSync is a multi-vendor marketplace &amp; cloud-based POS system built with Flutter and Supabase. It enables vendors to manage online and offline sales with real-time inventory synchronization, secure checkout, role-based dashboards, order tracking, product management, and integrated POS functionality.
+>>>>>>> f6c2791da0d127e87d253229c5cb7aa2184a27f8
